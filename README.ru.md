@@ -431,7 +431,7 @@ MiniAgent является частью более крупной экосист
 | Репо | Что он делает |
 |------|-------------|
 | **миниагент** (это репозиторий) | Всё — обучаемая модель + серверы MCP + навыки + хаб |
-| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp-server) | Автономный MCP Google Рекламы (29 инструментов) |
+| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp) | Автономный MCP Google Рекламы (29 инструментов) |
 | [google-ads-skills](https://github.com/itallstartedwithaidea/google-ads-skills) | Навыки использования автономного кода Claude для Google Ads |
 | [advertising-hub](https://github.com/itallstartedwithaidea/advertising-hub) | 14-платформенный горизонтальный разъем |
 | [google-ads-api-agent](https://github.com/itallstartedwithaidea/google-ads-api-agent) | Полноценный агент Google Рекламы с FastAPI |

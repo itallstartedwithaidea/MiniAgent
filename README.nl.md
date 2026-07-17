@@ -431,7 +431,7 @@ MiniAgent maakt deel uit van een groter open-source ecosysteem voor advertentie-
 | Repo | Wat het doet |
 |------|-------------|
 | **miniagent** (deze opslagplaats) | Alles — trainbaar model + MCP-servers + vaardigheden + hub |
-| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp-server) | Zelfstandige Google Ads MCP (29 tools) |
+| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp) | Zelfstandige Google Ads MCP (29 tools) |
 | [google-ads-skills](https://github.com/itallstartedwithaidea/google-ads-skills) | Zelfstandige Claude Codeervaardigheden voor Google Ads |
 | [advertising-hub](https://github.com/itallstartedwithaidea/advertising-hub) | Horizontale connector met 14 platforms |
 | [google-ads-api-agent](https://github.com/itallstartedwithaidea/google-ads-api-agent) | Volledige Google Ads-agent met FastAPI |

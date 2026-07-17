@@ -431,7 +431,7 @@ MiniAgent es parte de un ecosistema de inteligencia publicitaria de código abie
 | Repositorio | Qué hace |
 |------|-------------|
 | **miniagent** (este repositorio) | Todo: modelo entrenable + servidores MCP + habilidades + centro |
-| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp-server) | MCP independiente de Google Ads (29 herramientas) |
+| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp) | MCP independiente de Google Ads (29 herramientas) |
 | [google-ads-skills](https://github.com/itallstartedwithaidea/google-ads-skills) | Habilidades independientes de Claude Code para Google Ads |
 | [advertising-hub](https://github.com/itallstartedwithaidea/advertising-hub) | Conector horizontal de 14 plataformas |
 | [google-ads-api-agent](https://github.com/itallstartedwithaidea/google-ads-api-agent) | Agente completo de Google Ads con FastAPI |

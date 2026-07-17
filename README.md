@@ -434,7 +434,7 @@ MiniAgent is part of a larger open-source advertising intelligence ecosystem:
 | Repo | What It Does |
 |------|-------------|
 | **miniagent** (this repo) | Everything — trainable model + MCP servers + skills + hub |
-| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp-server) | Standalone Google Ads MCP (29 tools) |
+| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp) | Standalone Google Ads MCP (29 tools) |
 | [google-ads-skills](https://github.com/itallstartedwithaidea/google-ads-skills) | Standalone Claude Code skills for Google Ads |
 | [advertising-hub](https://github.com/itallstartedwithaidea/advertising-hub) | 14-platform horizontal connector |
 | [google-ads-api-agent](https://github.com/itallstartedwithaidea/google-ads-api-agent) | Full Google Ads agent with FastAPI |

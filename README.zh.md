@@ -433,7 +433,7 @@ MiniAgent 是更大的开源广告智能生态系统的一部分：
 |回购|它有什么作用 |
 |------|-------------|
 | **miniagent**（此存储库）|一切 — 可训练模型 + MCP 服务器 + 技能 + 中心 |
-| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp-server) |独立 Google Ads MCP（29 种工具）|
+| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp) |独立 Google Ads MCP（29 种工具）|
 | [google-ads-skills](https://github.com/itallstartedwithaidea/google-ads-skills) | Google Ads 的独立 Claude 代码技能 |
 | [advertising-hub](https://github.com/itallstartedwithaidea/advertising-hub) | 14平台水平连接器 |
 | [google-ads-api-agent](https://github.com/itallstartedwithaidea/google-ads-api-agent) |具有 FastAPI 的完整 Google Ads 代理 |

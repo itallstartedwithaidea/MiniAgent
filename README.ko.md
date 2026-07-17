@@ -431,7 +431,7 @@ MiniAgent는 대규모 오픈 소스 광고 인텔리전스 생태계의 일부�
 | 레포 | 그것이 하는 일 |
 |------|-------------|
 | **miniagent** (이 저장소) | 모든 것 - 훈련 가능한 모델 + MCP 서버 + 기술 + 허브 |
-| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp-server) | 독립형 Google Ads MCP(29개 도구) |
+| [google-ads-mcp-server](https://github.com/itallstartedwithaidea/google-ads-mcp) | 독립형 Google Ads MCP(29개 도구) |
 | [google-ads-skills](https://github.com/itallstartedwithaidea/google-ads-skills) | Google Ads를 위한 독립형 Claude Code 기술 |
 | [advertising-hub](https://github.com/itallstartedwithaidea/advertising-hub) | 14플랫폼 수평 커넥터 |
 | [google-ads-api-agent](https://github.com/itallstartedwithaidea/google-ads-api-agent) | FastAPI를 갖춘 전체 Google Ads 에이전트 |
