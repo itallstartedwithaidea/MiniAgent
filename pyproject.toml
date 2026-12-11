@@ -35,20 +35,20 @@ dependencies = [
 [project.optional-dependencies]
 google = ["google-ads>=30.0.0", "google-auth>=2.0"]
 meta = ["facebook-business>=19.0"]
-microsoft = ["bingads>=13.0"]
+microsoft = ["bingads>=13.0.27"]
 amazon = ["amazon-ads>=0.6.0"]
 all = [
     "google-ads>=30.0.0", "google-auth>=2.0",
     "facebook-business>=19.0",
-    "bingads>=13.0",
+    "bingads>=13.0.27",
     "amazon-ads>=0.6.0",
 ]
 train = [
-    "datasets>=2.0",
-    "trl>=0.8.0",
+    "datasets>=4.8.4",
+    "trl>=1.1.0",
     "peft>=0.10.0",
     "deepspeed>=0.14.0",
-    "wandb>=0.16.0",
+    "wandb>=0.25.1",
     "swanlab>=0.3.0",
 ]
 dev = ["pytest>=8.0", "ruff>=0.3.0"]
