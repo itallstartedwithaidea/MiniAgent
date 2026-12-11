@@ -416,7 +416,7 @@ curl -sSL https://raw.githubusercontent.com/itallstartedwithaidea/miniagent/main
 | [미니마인드](https://github.com/jingyaogong/minimind) | 징야오공 | 아파치 2.0 | 기본 모델 아키텍처, 훈련 파이프라인, 토크나이저 프레임워크 |
 | [cohnen/mcp-google-ads](https://github.com/cohnen/mcp-google-ads) | 에르네스토 코넨 | MIT | OAuth 토큰 지속성, 고객 ID 정규화 |
 | [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) | 구글 LLC | 아파치 2.0 | 싱글톤 코디네이터 패턴, field_mask 출력 |
-| [google-marketing-solutions/google_ads_mcp](https://github.com/google-marketing-solutions/google_ads_mcp) | 구글 LLC | 아파치 2.0 | 생략_unselected_resource_names, 문서 도구를 MCP 도구로 |
+| google-marketing-solutions/google_ads_mcp | 구글 LLC | 아파치 2.0 | 생략_unselected_resource_names, 문서 도구를 MCP 도구로 |
 | [gomarble-ai/google-ads-mcp-server](https://github.com/gomarble-ai/google-ads-mcp-server) | 고마블 AI | MIT | MCC 순회, 키워드 플래너, 이중 전송 |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 게리 탄 | MIT | 스킬 아키텍처 패턴, 역할 기반 에이전트 설계 |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | 스테판 앙고 | MIT | SKILL.md 표준, 다중 플랫폼 기술 형식 |

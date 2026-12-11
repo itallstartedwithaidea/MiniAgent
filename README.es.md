@@ -416,7 +416,7 @@ Este proyecto se basa en el trabajo de muchos contribuyentes de código abierto:
 | [minimente](https://github.com/jingyaogong/minimind) | JingyaoGong | Apache 2.0 | Arquitectura del modelo base, canal de capacitación, marco tokenizador |
 | [cohnen/mcp-google-ads](https://github.com/cohnen/mcp-google-ads) | Ernesto Cohnen | MIT | Persistencia del token OAuth, normalización de ID de cliente |
 | [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) | Google LLC | Apache 2.0 | Patrón coordinador singleton, salida field_mask |
-| [google-marketing-solutions/google_ads_mcp](https://github.com/google-marketing-solutions/google_ads_mcp) | Google LLC | Apache 2.0 | omit_unselected_resource_names, herramientas de documentación como herramientas MCP |
+| google-marketing-solutions/google_ads_mcp | Google LLC | Apache 2.0 | omit_unselected_resource_names, herramientas de documentación como herramientas MCP |
 | [gomarble-ai/google-ads-mcp-server](https://github.com/gomarble-ai/google-ads-mcp-server) | GoMarble AI | MIT | Recorrido de MCC, Planificador de palabras clave, transporte dual |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | Garry Tan | MIT | Patrones de arquitectura de habilidades, diseño de agentes basado en roles |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | Estefa Ango | MIT | SKILL.md formato de habilidad estándar y multiplataforma |

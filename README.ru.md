@@ -416,7 +416,7 @@ curl -sSL https://raw.githubusercontent.com/itallstartedwithaidea/miniagent/main
 | [миниразум](https://github.com/jingyaogong/minimind) | ЦзинъяоГонг | Апач 2.0 | Архитектура базовой модели, конвейер обучения, структура токенизатора |
 | [cohnen/mcp-google-ads](https://github.com/cohnen/mcp-google-ads) | Эрнесто Конен | Массачусетский технологический институт | Сохранение токена OAuth, нормализация идентификатора клиента |
 | [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) | ООО "Гугл" | Апач 2.0 | Шаблон координатора Singleton, вывод field_mask |
-| [google-marketing-solutions/google_ads_mcp](https://github.com/google-marketing-solutions/google_ads_mcp) | ООО "Гугл" | Апач 2.0 | omit_unselected_resource_names, инструменты документации как инструменты MCP |
+| google-marketing-solutions/google_ads_mcp | ООО "Гугл" | Апач 2.0 | omit_unselected_resource_names, инструменты документации как инструменты MCP |
 | [gomarble-ai/google-ads-mcp-server](https://github.com/gomarble-ai/google-ads-mcp-server) | ГоМарбл ИИ | Массачусетский технологический институт | Обход MCC, Планировщик ключевых слов, двойной транспорт |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | Гарри Тан | Массачусетский технологический институт | Шаблоны архитектуры навыков, проектирование агентов на основе ролей |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | Стеф Анго | Массачусетский технологический институт | SKILL.md стандартный, мультиплатформенный формат навыков |

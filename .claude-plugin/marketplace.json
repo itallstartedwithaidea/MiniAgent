@@ -1,0 +1,12 @@
+{
+  "name": "miniagent",
+  "owner": { "name": "It All Started With An Idea" },
+  "description": "Google Ads skills for Claude Code.",
+  "plugins": [
+    {
+      "name": "advertising-full",
+      "source": "./",
+      "description": "All MiniAgent advertising skills."
+    }
+  ]
+}

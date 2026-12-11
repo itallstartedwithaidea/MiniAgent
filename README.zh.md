@@ -418,7 +418,7 @@ curl -sSL https://raw.githubusercontent.com/itallstartedwithaidea/miniagent/main
 | [minimind](https://github.com/jingyaogong/minimind) |敬耀宫|阿帕奇2.0 |基础模型架构、训练管道、分词器框架 |
 | [cohnen/mcp-google-ads](https://github.com/cohnen/mcp-google-ads) |埃内斯托·科南 |麻省理工学院 | OAuth 令牌持久化、客户 ID 规范化 |
 | [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) |谷歌有限责任公司|阿帕奇2.0 |单例协调器模式，field_mask 输出 |
-| [google-marketing-solutions/google_ads_mcp](https://github.com/google-marketing-solutions/google_ads_mcp) |谷歌有限责任公司|阿帕奇2.0 | omit_unselected_resource_names，文档工具作为 MCP 工具 |
+| google-marketing-solutions/google_ads_mcp |谷歌有限责任公司|阿帕奇2.0 | omit_unselected_resource_names，文档工具作为 MCP 工具 |
 | [gomarble-ai/google-ads-mcp-server](https://github.com/gomarble-ai/google-ads-mcp-server) | GoMarble 人工智能 |麻省理工学院 | MCC遍历、关键词规划、双重传输|
 | [garrytan/gstack](https://github.com/garrytan/gstack) |加里·谭 |麻省理工学院 |技能架构模式、基于角色的代理设计 |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) |斯蒂芬·安戈 |麻省理工学院 | SKILL.md 标准、多平台技能格式 |

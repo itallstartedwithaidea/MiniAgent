@@ -1,0 +1,9 @@
+{
+  "name": "advertising-full",
+  "description": "MiniAgent's Google Ads skills: analysis, audits, PPC math, MCP setup and confirmed account changes.",
+  "version": "0.1.0",
+  "author": { "name": "It All Started With An Idea", "url": "https://ahmeego.com" },
+  "homepage": "https://github.com/itallstartedwithaidea/MiniAgent",
+  "repository": "https://github.com/itallstartedwithaidea/MiniAgent",
+  "license": "Apache-2.0"
+}

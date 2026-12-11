@@ -416,7 +416,7 @@ Dit project bouwt voort op het werk van veel open source-bijdragers:
 | [minimind](https://github.com/jingyaogong/minimind) | JingyaoGong | Apache 2.0 | Basismodelarchitectuur, trainingspijplijn, tokenizer-framework |
 | [cohnen/mcp-google-ads](https://github.com/cohnen/mcp-google-ads) | Ernesto Cohnen | MIT | OAuth-tokenpersistentie, normalisatie van klant-ID |
 | [googleads/google-ads-mcp](https://github.com/googleads/google-ads-mcp) | Google LLC | Apache 2.0 | Singleton-coördinatorpatroon, field_mask-uitvoer |
-| [google-marketing-solutions/google_ads_mcp](https://github.com/google-marketing-solutions/google_ads_mcp) | Google LLC | Apache 2.0 | laat_unselected_resource_names weg, doc-tools als MCP-tools |
+| google-marketing-solutions/google_ads_mcp | Google LLC | Apache 2.0 | laat_unselected_resource_names weg, doc-tools als MCP-tools |
 | [gomarble-ai/google-ads-mcp-server](https://github.com/gomarble-ai/google-ads-mcp-server) | GoMarble-AI | MIT | MCC traversal, Keyword Planner, duaal transport |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | Gary Tan | MIT | Vaardigheidsarchitectuurpatronen, rolgebaseerd agentontwerp |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | Steph Ango | MIT | SKILL.md standaard, multi-platform vaardigheidsformaat |
