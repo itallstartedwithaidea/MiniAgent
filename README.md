@@ -89,10 +89,10 @@ vllm serve itallstartedwithaidea/MiniAgent-104M --served-model-name "miniagent"
 
 ```bash
 # Google Ads MCP — 29 tools
-pip install miniagent[google]
+pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"
 
 # All platforms
-pip install miniagent[all]
+pip install "miniagent[all] @ git+https://github.com/itallstartedwithaidea/MiniAgent"
 
 # Claude Code
 claude mcp add miniagent-google -- python -m miniagent.mcp.google_ads
@@ -259,15 +259,15 @@ Every platform is a separate MCP server, pip-installable:
 
 | Platform | Install | Tools | Status |
 |----------|---------|-------|--------|
-| Google Ads | `pip install miniagent[google]` | 29 | ✅ Production |
-| Meta Ads | `pip install miniagent[meta]` | 18 | ✅ Production |
-| Microsoft Ads | `pip install miniagent[microsoft]` | 15 | 🔧 Beta |
-| Amazon Ads | `pip install miniagent[amazon]` | 12 | 🔧 Beta |
-| Reddit Ads | `pip install miniagent[reddit]` | 8 | 🔧 Beta |
-| TradeDesk | `pip install miniagent[tradedesk]` | 10 | 🔧 Beta |
-| LinkedIn Ads | `pip install miniagent[linkedin]` | 10 | 🔧 Beta |
-| TikTok Ads | `pip install miniagent[tiktok]` | 10 | 📋 Planned |
-| All platforms | `pip install miniagent[all]` | 80+ | — |
+| Google Ads | `pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 29 | ✅ Production |
+| Meta Ads | `pip install "miniagent[meta] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 18 | ✅ Production |
+| Microsoft Ads | `pip install "miniagent[microsoft] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 15 | 🔧 Beta |
+| Amazon Ads | `pip install "miniagent[amazon] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 12 | 🔧 Beta |
+| Reddit Ads | `pip install "miniagent[reddit] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 8 | 🔧 Beta |
+| TradeDesk | `pip install "miniagent[tradedesk] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🔧 Beta |
+| LinkedIn Ads | `pip install "miniagent[linkedin] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🔧 Beta |
+| TikTok Ads | `pip install "miniagent[tiktok] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 📋 Planned |
+| All platforms | `pip install "miniagent[all] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 80+ | — |
 
 ### Claude Code Integration
 

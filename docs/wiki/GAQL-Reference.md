@@ -67,12 +67,13 @@ LIMIT 100
 
 ### Auction Insights (Competitors)
 ```sql
-SELECT auction_insights.display_url,
-       metrics.search_impression_share,
-       metrics.search_overlap_rate,
-       metrics.search_outranking_share
-FROM auction_insights
+SELECT segments.auction_insight_domain,
+       metrics.auction_insight_search_impression_share,
+       metrics.auction_insight_search_overlap_rate,
+       metrics.auction_insight_search_outranking_share
+FROM campaign
 WHERE segments.date DURING LAST_30_DAYS
+ORDER BY metrics.auction_insight_search_impression_share DESC
 ```
 
 ## Date Predicates
@@ -100,7 +101,7 @@ WHERE segments.date DURING LAST_30_DAYS
 | `keyword_view` | Keyword performance (join of ad_group_criterion + metrics) |
 | `search_term_view` | Actual search queries that triggered ads |
 | `shopping_performance_view` | Shopping campaign product-level data |
-| `auction_insights` | Competitive metrics |
+| `campaign` with `segments.auction_insight_domain` | Competitive metrics (Google must approve your developer token) |
 | `change_event` | Account change history |
 
 ## Key Metric Notes

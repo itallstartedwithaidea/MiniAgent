@@ -87,10 +87,10 @@ vllm serve itallstartedwithaidea/MiniAgent-104M --served-model-name "miniagent"
 
 ```bash
 # Google Ads MCP — 29 tools
-pip install miniagent[google]
+pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"
 
 # All platforms
-pip install miniagent[all]
+pip install "miniagent[all] @ git+https://github.com/itallstartedwithaidea/MiniAgent"
 
 # Claude Code
 claude mcp add miniagent-google -- python -m miniagent.mcp.google_ads
@@ -258,15 +258,15 @@ MiniAgent
 
 |平台|安装 |工具|状态 |
 |----------|---------|--------|--------|
-|谷歌广告 | `pip install miniagent[google]` | 29 | 29 ✅ 生产 |
-|元广告 | `pip install miniagent[meta]` | 18 | 18 ✅ 生产 |
-|微软广告| `pip install miniagent[microsoft]` | 15 | 15 🔧 测试版 |
-|亚马逊广告 | `pip install miniagent[亚马逊]` | 12 | 12 🔧 测试版 |
-| Reddit 广告 | `pip install miniagent[reddit]` | 8 | 🔧 测试版 |
-|贸易台| `pip install miniagent[tradedesk]` | 10 | 10 🔧 测试版 |
-|领英广告 | `pip install miniagent[linkedin]` | 10 | 10 🔧 测试版 |
-| TikTok 广告 | `pip install miniagent[tiktok]` | 10 | 10 📋 计划 |
-|全平台 | `pip install miniagent[全部]` | 80+ | — |
+|谷歌广告 | `pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 29 | 29 ✅ 生产 |
+|元广告 | `pip install "miniagent[meta] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 18 | 18 ✅ 生产 |
+|微软广告| `pip install "miniagent[microsoft] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 15 | 15 🔧 测试版 |
+|亚马逊广告 | `pip install "miniagent[amazon] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 12 | 12 🔧 测试版 |
+| Reddit 广告 | `pip install "miniagent[reddit] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 8 | 🔧 测试版 |
+|贸易台| `pip install "miniagent[tradedesk] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 10 🔧 测试版 |
+|领英广告 | `pip install "miniagent[linkedin] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 10 🔧 测试版 |
+| TikTok 广告 | `pip install "miniagent[tiktok] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 10 📋 计划 |
+|全平台 | `pip install "miniagent[all] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 80+ | — |
 
 ### 克劳德代码集成
 

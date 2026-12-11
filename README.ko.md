@@ -85,10 +85,10 @@ vllm serve itallstartedwithaidea/MiniAgent-104M --served-model-name "miniagent"
 
 ```bash
 # Google Ads MCP — 29 tools
-pip install miniagent[google]
+pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"
 
 # All platforms
-pip install miniagent[all]
+pip install "miniagent[all] @ git+https://github.com/itallstartedwithaidea/MiniAgent"
 
 # Claude Code
 claude mcp add miniagent-google -- python -m miniagent.mcp.google_ads
@@ -256,15 +256,15 @@ MiniAgent
 
 | 플랫폼 | 설치 | 도구 | 상태 |
 |----------|---------|-------|--------|
-| 구글 광고 | `pip install miniagent[google]` | 29 | ✅ 생산 |
-| 메타 광고 | `pip install miniagent[meta]` | 18 | ✅ 생산 |
-| 마이크로소프트 광고 | `pip install miniagent[microsoft]` | 15 | 🔧 베타 |
-| 아마존 광고 | `pip install miniagent[amazon]` | 12 | 🔧 베타 |
-| 레딧 광고 | `pip install miniagent[reddit]` | 8 | 🔧 베타 |
-| 트레이드데스크 | `pip install miniagent[tradedesk]` | 10 | 🔧 베타 |
-| 링크드인 광고 | `pip install miniagent[linkedin]` | 10 | 🔧 베타 |
-| 틱톡 광고 | `pip install miniagent[tiktok]` | 10 | 📋 예정 |
-| 모든 플랫폼 | `pip install miniagent[모두]` | 80세 이상 | — |
+| 구글 광고 | `pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 29 | ✅ 생산 |
+| 메타 광고 | `pip install "miniagent[meta] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 18 | ✅ 생산 |
+| 마이크로소프트 광고 | `pip install "miniagent[microsoft] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 15 | 🔧 베타 |
+| 아마존 광고 | `pip install "miniagent[amazon] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 12 | 🔧 베타 |
+| 레딧 광고 | `pip install "miniagent[reddit] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 8 | 🔧 베타 |
+| 트레이드데스크 | `pip install "miniagent[tradedesk] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🔧 베타 |
+| 링크드인 광고 | `pip install "miniagent[linkedin] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🔧 베타 |
+| 틱톡 광고 | `pip install "miniagent[tiktok] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 📋 예정 |
+| 모든 플랫폼 | `pip install "miniagent[all] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 80세 이상 | — |
 
 ### 클로드 코드 통합
 

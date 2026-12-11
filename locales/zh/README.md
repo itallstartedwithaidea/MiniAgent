@@ -33,7 +33,7 @@ MiniAgent 是一个三合一仓库：
 ollama run itallstartedwithaidea/miniagent
 
 # 安装MCP服务器（连接真实广告账户）
-pip install miniagent[google]
+pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"
 
 # 安装Claude Code技能（无需API）
 /plugin marketplace add itallstartedwithaidea/miniagent

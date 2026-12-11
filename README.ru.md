@@ -85,10 +85,10 @@ vllm serve itallstartedwithaidea/MiniAgent-104M --served-model-name "miniagent"
 
 ```bash
 # Google Ads MCP — 29 tools
-pip install miniagent[google]
+pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"
 
 # All platforms
-pip install miniagent[all]
+pip install "miniagent[all] @ git+https://github.com/itallstartedwithaidea/MiniAgent"
 
 # Claude Code
 claude mcp add miniagent-google -- python -m miniagent.mcp.google_ads
@@ -256,15 +256,15 @@ MiniAgent
 
 | Платформа | Установить | Инструменты | Статус |
 |----------|---------|-------|--------|
-| Google Реклама | `pip install miniagent[google]` | 29 | ✅ Производство |
-| Мета-объявления | `pip install miniagent[meta]` | 18 | ✅ Производство |
-| Реклама Майкрософт | `pip install miniagent[microsoft]` | 15 | 🔧 Бета |
-| Объявления Амазонки | `pip install miniagent[amazon]` | 12 | 🔧 Бета |
-| Объявления на Reddit | `pip install miniagent[reddit]` | 8 | 🔧 Бета |
-| ТрейдДеск | `pip install miniagent[tradedesk]` | 10 | 🔧 Бета |
-| Реклама в LinkedIn | `pip install miniagent[linkedin]` | 10 | 🔧 Бета |
-| Реклама в Тик Ток | `pip install miniagent[tiktok]` | 10 | 📋 Планируется |
-| Все платформы | `pip install miniagent[all]` | 80+ | — |
+| Google Реклама | `pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 29 | ✅ Производство |
+| Мета-объявления | `pip install "miniagent[meta] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 18 | ✅ Производство |
+| Реклама Майкрософт | `pip install "miniagent[microsoft] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 15 | 🔧 Бета |
+| Объявления Амазонки | `pip install "miniagent[amazon] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 12 | 🔧 Бета |
+| Объявления на Reddit | `pip install "miniagent[reddit] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 8 | 🔧 Бета |
+| ТрейдДеск | `pip install "miniagent[tradedesk] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🔧 Бета |
+| Реклама в LinkedIn | `pip install "miniagent[linkedin] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🔧 Бета |
+| Реклама в Тик Ток | `pip install "miniagent[tiktok] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 📋 Планируется |
+| Все платформы | `pip install "miniagent[all] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 80+ | — |
 
 ### Интеграция кода Клода
 

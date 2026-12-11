@@ -28,7 +28,7 @@ MiniAgent es tres cosas en un solo repositorio:
 
 ```bash
 ollama run itallstartedwithaidea/miniagent
-pip install miniagent[google]
+pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"
 ```
 
 ## Licencia
