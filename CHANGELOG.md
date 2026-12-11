@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased] - 2026-12-10
+### Changed
+- Needs `google-ads` 30 or later. Older releases call API versions Google has shut off or is about to.
+- CI uses the current GitHub Actions versions.
+
 ## [0.2.0] - 2026-03-22
 ### Added
 - All 14 MCP server scaffolds (Google, Meta, Microsoft, Amazon, Reddit, TradeDesk, LinkedIn, TikTok, Snapchat, Pinterest, Criteo, AdRoll, Quora, X/Twitter)
