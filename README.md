@@ -263,12 +263,12 @@ Every platform is a separate MCP server, pip-installable:
 |----------|---------|-------|--------|
 | Google Ads | `pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 29 | 🧩 Template |
 | Meta Ads | `pip install "miniagent[meta] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 18 | 🧩 Template |
-| Microsoft Ads | `pip install "miniagent[microsoft] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 15 | 🔧 Beta |
-| Amazon Ads | `pip install "miniagent[amazon] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 12 | 🔧 Beta |
-| Reddit Ads | `pip install "miniagent[reddit] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 8 | 🔧 Beta |
-| TradeDesk | `pip install "miniagent[tradedesk] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🔧 Beta |
-| LinkedIn Ads | `pip install "miniagent[linkedin] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🔧 Beta |
-| TikTok Ads | `pip install "miniagent[tiktok] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 📋 Planned |
+| Microsoft Ads | `pip install "miniagent[microsoft] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 15 | 🧩 Template |
+| Amazon Ads | `pip install "miniagent[amazon] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 12 | 🧩 Template |
+| Reddit Ads | `pip install "miniagent[reddit] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 8 | 🧩 Template |
+| TradeDesk | `pip install "miniagent[tradedesk] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🧩 Template |
+| LinkedIn Ads | `pip install "miniagent[linkedin] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🧩 Template |
+| TikTok Ads | `pip install "miniagent[tiktok] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 10 | 🧩 Template |
 | All platforms | `pip install "miniagent[all] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 80+ | — |
 
 ### Claude Code Integration
@@ -468,7 +468,7 @@ Apache 2.0 — same as minimind. See [LICENSE](LICENSE).
 
 ## Author
 
-**John Williams** · Senior Paid Media Specialist · [Seer Interactive](https://seerinteractive.com)
+**John Williams** · previously Senior Paid Media Specialist at [Seer Interactive](https://seerinteractive.com)
 Founder, [ahmeego.com](https://ahmeego.com) · [It All Started With A Idea](https://itallstartedwithaidea.com)
 
 15+ years managing enterprise digital advertising ($48M+ annual spend) across Google, Meta, Microsoft, Amazon.
