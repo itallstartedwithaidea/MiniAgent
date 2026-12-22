@@ -31,7 +31,7 @@ MiniAgent is three things in one repo:
 
 1. **A trainable advertising AI** — Fork of [minimind](https://github.com/jingyaogong/minimind) (Apache 2.0, 42k stars) retrained on advertising domain data. 26M-104M parameters. Train it yourself in 28 minutes on a single GPU for ~$0.13. Trained models: [MiniAgent-104M](https://huggingface.co/itallstartedwithaidea/MiniAgent-104M) · [MiniAgent-26M](https://huggingface.co/itallstartedwithaidea/MiniAgent-26M). The model learns GAQL, campaign structure, bid strategy, PPC math, cross-platform terminology, and creative analysis across 60+ advertising platforms.
 
-2. **A production MCP server ecosystem** — 14 ad platform connectors (Google, Meta, Microsoft, Amazon, Reddit, TradeDesk, LinkedIn, Criteo, AdRoll, TikTok, Snapchat, Pinterest, Quora, X/Twitter) with 80+ tools, all pip-installable.
+2. **MCP server templates** — starter code for 14 ad platform connectors (Google, Meta, Microsoft, Amazon, Reddit, TradeDesk, LinkedIn, Criteo, AdRoll, TikTok, Snapchat, Pinterest, Quora, X/Twitter), all pip-installable. Most tools are placeholders to build on, not finished connectors.
 
 3. **An agent skills platform** — Claude Code skills, Codex skills, Gemini CLI skills for advertising analysis, auditing, safe write operations, PPC math, and cross-platform reporting.
 
@@ -255,12 +255,14 @@ The model learns to prefer good PPC advice over bad:
 
 ## MCP Servers
 
+> **Status:** these servers are templates. Most tools return a placeholder and do not call the ad platform yet. For a working Google Ads server, use [google-ads-mcp](https://github.com/itallstartedwithaidea/google-ads-mcp).
+
 Every platform is a separate MCP server, pip-installable:
 
 | Platform | Install | Tools | Status |
 |----------|---------|-------|--------|
-| Google Ads | `pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 29 | ✅ Production |
-| Meta Ads | `pip install "miniagent[meta] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 18 | ✅ Production |
+| Google Ads | `pip install "miniagent[google] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 29 | 🧩 Template |
+| Meta Ads | `pip install "miniagent[meta] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 18 | 🧩 Template |
 | Microsoft Ads | `pip install "miniagent[microsoft] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 15 | 🔧 Beta |
 | Amazon Ads | `pip install "miniagent[amazon] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 12 | 🔧 Beta |
 | Reddit Ads | `pip install "miniagent[reddit] @ git+https://github.com/itallstartedwithaidea/MiniAgent"` | 8 | 🔧 Beta |
@@ -410,6 +412,18 @@ This installs everything: Python dependencies, model weights, MCP servers, Claud
 
 ---
 
+## Use Buddy without any setup
+
+**[Buddy by Ahmeego](https://ahmeego.com)** is our hosted Google Ads agent. Nothing to install and no API keys:
+
+- **Inside Claude, Cursor or Gemini CLI:** add the connector `https://mcp.ahmeego.com/mcp` and sign in with Google ([setup guide](https://ahmeego.com/docs/mcp/))
+- **On the web:** [ahmeego.com](https://ahmeego.com)
+- **On your phone:** [iPhone and Android](https://ahmeego.com/apps/)
+
+Buddy reads Google Ads, Analytics and Search Console, and shows you every change before it is made.
+
+---
+
 ## Attribution
 
 This project builds on the work of many open-source contributors:
@@ -455,7 +469,7 @@ Apache 2.0 — same as minimind. See [LICENSE](LICENSE).
 ## Author
 
 **John Williams** · Senior Paid Media Specialist · [Seer Interactive](https://seerinteractive.com)
-Founder, [googleadsagent.ai](https://googleadsagent.ai) · [It All Started With A Idea](https://itallstartedwithaidea.com)
+Founder, [ahmeego.com](https://ahmeego.com) · [It All Started With A Idea](https://itallstartedwithaidea.com)
 
 15+ years managing enterprise digital advertising ($48M+ annual spend) across Google, Meta, Microsoft, Amazon.
 Speaker: Hero Conf · Published: Search Engine Land · Built for the practitioner the platform forgot.
